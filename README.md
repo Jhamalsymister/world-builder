@@ -3,7 +3,7 @@
                        Version 2, June 1991
 
  Copyright (C) 1989, 1991 Jhamal Symister LLC, The welding division Inc.,
- 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+ AJAX,ON, L1T4E6 CANADA
  Everyone is permitted to copy and distribute verbatim copies
  of this license document, but changing it is not allowed.
 
